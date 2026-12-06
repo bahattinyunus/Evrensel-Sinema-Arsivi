@@ -125,3 +125,7 @@ Bu nedenle, her analiz filmin derisinin en altına nüfuz edebilmek için spesif
 <p align="center">
   <i>"Sinema, hayatın sıkıcılığının acımasızca kesilip atılmış konsantre bir halidir."</i> — **Alfred Hitchcock**
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
